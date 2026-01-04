@@ -1,0 +1,15 @@
+{
+    "input_csv": "invoices.csv",
+    "output_dir": "invoices",
+    "archive_dir": "archive",
+    "log_dir": "logs",
+    "currency_symbol": "$",
+    "pdf": {
+        "title": "INVOICE",
+        "page_size": "LETTER"
+    },
+    "run_conditions": {
+        "run_if_csv_changed": true
+    },
+    "timestamp": 1767533755.964998
+}
